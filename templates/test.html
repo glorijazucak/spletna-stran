@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - {{username}}</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            font-style: italic;
+            color: #777;
+        }
+        section {
+            margin-bottom: 20px;
+        }
+        h2 {
+            background-color: #4CAF50;
+            color: white;
+            padding: 5px;
+            margin: 0;
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        ul li {
+            margin: 5px 0;
+        }
+        .contact-info, .education, .experience, .skills {
+            margin-top: 15px;
+        }
+        .contact-info li, .education li, .experience li, .skills li {
+            padding: 5px;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            font-size: 0.9em;
+            background-color: #333;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- Header Section -->
+    <header>
+        <h1>{{username}}</h1>
+        <p>Job Title (e.g., Web Developer, Graphic Designer, etc.)</p>
+    </header>
+
+    <!-- Contact Info Section -->
+    <section class="contact-info">
+        <h2>Contact Information</h2>
+        <ul>
+            <li>Email: {{username}}.mail.si</li>
+            <li>Phone: +123 456 789</li>
+            <li>LinkedIn: linkedin.com/in/your-profile</li>
+            <li>GitHub: github.com/your-username</li>
+        </ul>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education">
+        <h2>Education</h2>
+        <ul>
+            <li>
+                <strong>University Name</strong> - Degree (e.g., Bachelor of Science in Computer Science) <br>
+                <em>Year of Graduation: 2020</em>
+            </li>
+            <li>
+                <strong>High School Name</strong> - High School Diploma <br>
+                <em>Year of Graduation: 2016</em>
+            </li>
+        </ul>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section class="experience">
+        <h2>Work Experience</h2>
+        <ul>
+            <li>
+                <strong>Job Title</strong> at Company Name <br>
+                <em>Year - Year</em>
+                <p>Short description of responsibilities and achievements.</p>
+            </li>
+            <li>
+                <strong>Job Title</strong> at Another Company <br>
+                <em>Year - Year</em>
+                <p>Short description of responsibilities and achievements.</p>
+            </li>
+        </ul>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>Skill 1 (e.g., HTML, CSS, JavaScript)</li>
+            <li>Skill 2 (e.g., Python, Java)</li>
+            <li>Skill 3 (e.g., Adobe Photoshop)</li>
+            <li>Skill 4 (e.g., Project Management)</li>
+        </ul>
+    </section>
+</div>
+
+<!-- Footer Section -->
+<footer>
+    <p>&copy; 2025 Your Name. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
